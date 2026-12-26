@@ -45,3 +45,5 @@ h2::after{content:"";display:block;height:5px;border-radius:3px;margin-top:16px;
 .contact-links a{color:#6a4fa3}
 footer{text-align:center;color:#a49cc4;padding:30px 20px 44px;font-size:.92rem}
 @media(max-width:560px){.card{padding:24px 16px 18px}.photo{width:140px;height:140px}section{padding:42px 0 24px}}
+.exp-points{text-align:left;max-width:640px;margin:10px auto;color:#5b5670;line-height:1.7}
+.exp-points li{margin:4px 0}
